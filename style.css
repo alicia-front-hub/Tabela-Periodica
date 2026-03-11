@@ -1,0 +1,94 @@
+td{
+    width: 5%;
+    height: 8vh;
+    text-align: center;
+}
+table{
+    width: 100%;
+}
+h2{
+    margin: 0;
+}
+div{
+    text-align: left;
+}
+h1{
+    text-align: center;
+    font-size: 60px;
+}
+h3{
+    font-size: 20px;
+}
+
+.elemento{ border: solid;}
+.não_metais{
+    background-color: #B3D76A;
+    border: solid;
+}
+.gases_nobres{
+    background-color: #67AFDE;
+    border: solid;
+}
+.metais_alcalinos{
+    background-color: #F5C95E;
+    border: solid;
+}
+.metais_alcalino_terrosos{
+    background-color: #EFE55B;
+    border: solid;
+}
+.semimetais{
+    background-color: #66C4BC;
+    border: solid;
+}
+.halogênios{
+    background-color: #A7DFF3;
+    border: solid;
+}
+.outros_metais{
+    background-color: #A2C6D2;
+    border: solid;
+}
+.metais_de_transição{
+    background-color: #F2B0B0;
+    border: solid
+}
+.lactanídeos{
+    background-color: #97D7E1;
+    border: solid;
+}
+.actinídios{
+    background-color: #E2BDD8;
+    border: solid;
+}
+
+.não_metais:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.gases_nobres:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.metais_alcalinos:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.metais_alcalino_terrosos:hover {
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.semimetais:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.halogênios:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.outros_metais:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.metais_de_transição:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.lactanídeos:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
+.actinídios:hover{
+    transform: translateY(80px); transition: 1s; box-shadow: 0 80px 80px black;
+}
